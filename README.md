@@ -1,173 +1,172 @@
-<img src="./assets/banner.png">
+
 <div align="center">
 
-<img src="./assets/banner.png" alt="Paula Florentino — Business Operations and Systems Specialist" width="100%">
+<img src="./banner.png" width="100%" alt="Paula Florentino — Business Operations and Systems Specialist">
 
 <br>
 
-<sub>BUSINESS OPERATIONS / EXECUTIVE SUPPORT / SYSTEMS & AUTOMATION</sub>
+![Business Operations](https://img.shields.io/badge/Business_Operations-F2DCE4?style=flat-square&logoColor=573D49)
+![Executive Assistance](https://img.shields.io/badge/Executive_Assistance-E9DFF0?style=flat-square)
+![Virtual Assistance](https://img.shields.io/badge/Virtual_Assistance-F1E4DC?style=flat-square)
+![Project Coordination](https://img.shields.io/badge/Project_Coordination-F2DCE4?style=flat-square)
+![AI & Automation](https://img.shields.io/badge/AI_%26_Automation-E9DFF0?style=flat-square)
 
-# A little less chaos. A lot more clarity.
+# Good work starts behind the scenes.
 
-I'm Paula. I organize the moving parts of a business, improve the way things work, and make sure the important details don't get lost along the way.
+I’m Paula — the person who keeps things organized, connects the dots, and finds better ways to get things done.
 
-[Explore my work](#selected-work) · [My toolkit](#my-digital-desk) · [LinkedIn](https://linkedin.com/in/paulaflorentino) · [Get in touch](mailto:traehflorentino@gmail.com)
+<sub>BASED IN THE PHILIPPINES &nbsp; / &nbsp; WORKING WITH GLOBAL TEAMS</sub>
+
+<br><br>
+
+[![Explore my work](https://img.shields.io/badge/Explore_my_work-C58FA5?style=for-the-badge&logo=readme&logoColor=white)](#selected-work)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-E9DFF0?style=for-the-badge&logo=linkedin&logoColor=573D49)](https://linkedin.com/in/paulaflorentino)
+[![Email](https://img.shields.io/badge/Say_hello-F1E4DC?style=for-the-badge&logo=gmail&logoColor=573D49)](mailto:traehflorentino@gmail.com)
 
 </div>
 
 ---
 
-## 01 / The person behind the spreadsheets
+![Chapter 01](https://img.shields.io/badge/01-THE_INTRODUCTION-D8A5B5?style=for-the-badge&labelColor=654B59)
 
-I have over four years of experience supporting international businesses across business operations, executive assistance, e-commerce, project coordination, and content support.
+## A little about me
 
-My work usually involves a little bit of everything: keeping projects on track, supporting executives, managing business records, improving workflows, and figuring out which repetitive tasks don't actually need to be repetitive.
+I've spent over four years supporting international businesses across executive assistance, business operations, e-commerce, project coordination, and content support.
 
-I also hold a Bachelor's degree in Nursing. An unexpected combination, perhaps, but attention to detail, adaptability, and confidentiality translate surprisingly well into business operations.
+I'm comfortable switching between executive schedules, business systems, spreadsheets, creative projects, and the occasional workflow that needs a little untangling.
 
-**My favorite kind of work?** Taking something unnecessarily complicated and making it easier for everyone involved.
+I also have a Bachelor's degree in Nursing — a different career path that taught me the value of accuracy, confidentiality, and staying composed when things get busy.
 
-<table>
-<tr>
-<td align="center" width="33%">
-<h2>4+</h2>
-Years of professional experience
-</td>
-<td align="center" width="33%">
-<h2>PH</h2>
-Based in the Philippines
-</td>
-<td align="center" width="33%">
-<h2>BSN</h2>
-Bachelor of Science in Nursing
-</td>
-</tr>
-</table>
+> I enjoy solving business problems. The occasional perfectly organized spreadsheet is a bonus.
+
+<div align="center">
+
+![Experience](https://img.shields.io/badge/EXPERIENCE-4%2B_YEARS-D8A5B5?style=for-the-badge&labelColor=654B59)
+![Education](https://img.shields.io/badge/EDUCATION-BS_NURSING-C6B5D8?style=for-the-badge&labelColor=654B59)
+![Work](https://img.shields.io/badge/WORK_STYLE-REMOTE-E8CDBD?style=for-the-badge&labelColor=654B59)
+
+</div>
+
+<br>
 
 <a name="selected-work"></a>
 
-## 02 / Less talking, more showing
+![Chapter 02](https://img.shields.io/badge/02-THE_PROJECT_SHELF-D8A5B5?style=for-the-badge&labelColor=654B59)
 
-A small collection of things I've put together to demonstrate how I organize information, communicate, and build practical business systems.
+## Things I've put together
+
+A few projects that show how I think, organize information, and approach everyday business challenges.
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-<sub>01 — BUSINESS SYSTEMS</sub>
+![Project 01](https://img.shields.io/badge/PROJECT_01-BUSINESS_SYSTEMS-E7C4D2?style=flat-square&labelColor=654B59)
 
 ### The Operations Dashboard
 
-A centralized workspace designed to make task ownership, deadlines, project progress, and reporting easier to manage.
+*Making the moving parts visible.*
 
-**Inside the project**
+A centralized business workspace for tracking responsibilities, deadlines, project progress, and operational performance.
 
-- Project and task management
-- Automated workflows
-- Performance dashboards
-- Centralized reporting
+![Sheets](https://img.shields.io/badge/Google_Sheets-E8DFEF?style=flat-square&logo=googlesheets&logoColor=654B59)
+![Apps Script](https://img.shields.io/badge/Apps_Script-E8DFEF?style=flat-square)
 
-`Google Sheets` `Apps Script`
+**What's inside:** Task tracking, dashboards, workflow automation, and centralized reporting.
 
-[Explore the workspace ↗](https://docs.google.com/spreadsheets/d/1SYCM_exF-We3dLR6ql4Oky4aXHipGcwaAVn_unMTmWU/edit?usp=sharing)
+[![Open project](https://img.shields.io/badge/Explore_project-C58FA5?style=for-the-badge)](https://docs.google.com/spreadsheets/d/1SYCM_exF-We3dLR6ql4Oky4aXHipGcwaAVn_unMTmWU/edit?usp=sharing)
 
 </td>
 <td width="50%" valign="top">
 
-<sub>02 — EXECUTIVE SUPPORT</sub>
+![Project 02](https://img.shields.io/badge/PROJECT_02-EXECUTIVE_SUPPORT-D8C9E7?style=flat-square&labelColor=654B59)
 
 ### The Executive Desk
 
-An executive productivity workspace built around keeping schedules, priorities, appointments, and follow-ups organized.
+*Because busy shouldn't mean disorganized.*
 
-**Inside the project**
+A productivity workspace designed to keep executive schedules, appointments, priorities, and follow-ups in one place.
 
-- Executive calendar management
-- Schedule coordination
-- Priority tracking
-- Administrative organization
+![Sheets](https://img.shields.io/badge/Google_Sheets-F0DFE5?style=flat-square&logo=googlesheets&logoColor=654B59)
+![Planning](https://img.shields.io/badge/Planning-F0DFE5?style=flat-square)
 
-`Google Sheets` `Executive Assistance`
+**What's inside:** Calendar coordination, priority management, and administrative tracking.
 
-[Explore the workspace ↗](https://docs.google.com/spreadsheets/d/1DqUoPTL5X2r7DQAqisAEV0PguprMk51yEvKPr4vHFjQ/edit?usp=sharing)
+[![Open project](https://img.shields.io/badge/Explore_project-B5A0CA?style=for-the-badge)](https://docs.google.com/spreadsheets/d/1DqUoPTL5X2r7DQAqisAEV0PguprMk51yEvKPr4vHFjQ/edit?usp=sharing)
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
-<sub>03 — CONTENT & COMMUNICATIONS</sub>
+![Project 03](https://img.shields.io/badge/PROJECT_03-CONTENT_%26_DESIGN-E8CDBD?style=flat-square&labelColor=654B59)
 
 ### The Newsletter Edit
 
-A newsletter sample combining clear messaging, thoughtful content organization, and a clean visual presentation.
+*Information worth opening.*
 
-**Inside the project**
+A newsletter sample combining business communication, editorial writing, content organization, and visual presentation.
 
-- Newsletter writing
-- Content organization
-- Editorial design
-- Brand communication
+![Canva](https://img.shields.io/badge/Canva-F0DFE5?style=flat-square&logo=canva&logoColor=654B59)
+![Writing](https://img.shields.io/badge/Content_Writing-F0DFE5?style=flat-square)
 
-`Canva` `Content Writing`
+**What's inside:** Newsletter copy, editorial layout, and brand communication.
 
-[Read the newsletter ↗](https://drive.google.com/file/d/1NGMSJALaz7BQwCH3ximpea7S18QqyPcl/view?usp=sharing)
+[![Open project](https://img.shields.io/badge/Read_the_newsletter-C58FA5?style=for-the-badge)](https://drive.google.com/file/d/1NGMSJALaz7BQwCH3ximpea7S18QqyPcl/view?usp=sharing)
 
 </td>
 <td width="50%" valign="top">
 
-<sub>04 — PROFESSIONAL COMMUNICATIONS</sub>
+![Project 04](https://img.shields.io/badge/PROJECT_04-COMMUNICATIONS-E7C4D2?style=flat-square&labelColor=654B59)
 
 ### The Art of Following Up
 
-A writing sample demonstrating professional outreach that sounds like an actual conversation rather than an automated email.
+*Professional communication, without sounding like a robot.*
 
-**Inside the project**
+An outreach and follow-up writing sample focused on building professional relationships through thoughtful correspondence.
 
-- Personalized outreach
-- Partnership communication
-- Professional follow-ups
-- Relationship building
+![Outreach](https://img.shields.io/badge/Outreach-E8DFEF?style=flat-square)
+![Email](https://img.shields.io/badge/Email_Writing-E8DFEF?style=flat-square)
 
-`Email Writing` `Business Communication`
+**What's inside:** Personalized introductions, partnership communication, and professional follow-ups.
 
-[Read the writing sample ↗](https://drive.google.com/file/d/1UnFba7MKnOSfdmAosAGI8ZDE-yO7NVIo/view?usp=sharing)
+[![Open project](https://img.shields.io/badge/Read_the_sample-B5A0CA?style=for-the-badge)](https://drive.google.com/file/d/1UnFba7MKnOSfdmAosAGI8ZDE-yO7NVIo/view?usp=sharing)
 
 </td>
 </tr>
 </table>
 
-<sub>These are independent portfolio projects and illustrative work samples, created to demonstrate my approach and capabilities.</sub>
+<sub>Independent portfolio projects and illustrative work samples, created to demonstrate my capabilities.</sub>
 
----
+<br>
 
-## 03 / Where I can make a difference
+![Chapter 03](https://img.shields.io/badge/03-WHERE_I_FIT_IN-D8A5B5?style=for-the-badge&labelColor=654B59)
+
+## More than a job title
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### Executive & Administrative Support
+![01](https://img.shields.io/badge/01-EXECUTIVE_%26_ADMINISTRATIVE_SUPPORT-E7C4D2?style=flat-square&labelColor=654B59)
 
-Keeping the day-to-day organized so leadership can focus on the bigger picture.
+**Keeping the day-to-day running.**
 
 - Executive calendar and inbox management
 - Meeting and schedule coordination
-- Business correspondence
-- Research and documentation
-- Follow-ups and administrative support
+- Research and correspondence
+- Administrative support and follow-ups
 
 </td>
 <td width="50%" valign="top">
 
-### Business Operations & Systems
+![02](https://img.shields.io/badge/02-BUSINESS_OPERATIONS-D8C9E7?style=flat-square&labelColor=654B59)
 
-Creating structure around the moving parts of a growing business.
+**Connecting people, processes, and information.**
 
 - CRM and ERP administration
 - E-commerce and order management
 - Product and inventory data
-- Process documentation
 - Cross-functional coordination
 
 </td>
@@ -175,26 +174,24 @@ Creating structure around the moving parts of a growing business.
 <tr>
 <td width="50%" valign="top">
 
-### Projects & Productivity
+![03](https://img.shields.io/badge/03-PROJECT_MANAGEMENT-E8CDBD?style=flat-square&labelColor=654B59)
 
-Making sure tasks have owners, deadlines have meaning, and projects keep moving.
+**Turning plans into completed work.**
 
-- Project planning and coordination
+- Project and deadline coordination
 - Workspace configuration
-- Task and deadline management
 - Dashboards and reporting
-- Team onboarding and SOPs
+- SOPs and team onboarding
 
 </td>
 <td width="50%" valign="top">
 
-### AI & Workflow Automation
+![04](https://img.shields.io/badge/04-AI_%26_AUTOMATION-E7C4D2?style=flat-square&labelColor=654B59)
 
-Finding practical ways to reduce repetitive work without making the process unnecessarily complicated.
+**Making repetitive work less repetitive.**
 
 - AI-assisted research and analysis
-- Workflow configuration
-- Automated reminders and task assignments
+- Workflow automation
 - Spreadsheet automation
 - Prompt development and AI workflows
 
@@ -202,167 +199,158 @@ Finding practical ways to reduce repetitive work without making the process unne
 </tr>
 </table>
 
+<br>
+
 <a name="my-digital-desk"></a>
 
-## 04 / What's on my digital desk?
+![Chapter 04](https://img.shields.io/badge/04-THE_DIGITAL_DESK-D8A5B5?style=for-the-badge&labelColor=654B59)
 
-Tools I use to organize, communicate, build, and occasionally save myself from doing the same task twice.
+## What's in my toolkit?
 
-#### Productivity & Project Management
+A curated selection of platforms I use or have hands-on experience with. Different tools, different purposes, one goal: getting good work done.
 
-![ClickUp](https://img.shields.io/badge/ClickUp-E9D5DF?style=flat-square&logo=clickup&logoColor=59404D)
-![Asana](https://img.shields.io/badge/Asana-E9D5DF?style=flat-square&logo=asana&logoColor=59404D)
-![Notion](https://img.shields.io/badge/Notion-E9D5DF?style=flat-square&logo=notion&logoColor=59404D)
-![Monday.com](https://img.shields.io/badge/Monday.com-E9D5DF?style=flat-square)
+### Planning & productivity
 
-#### Business Systems & CRM
+![ClickUp](https://img.shields.io/badge/ClickUp-F0DCE5?style=for-the-badge&logo=clickup&logoColor=654B59)
+![Asana](https://img.shields.io/badge/Asana-F0DCE5?style=for-the-badge&logo=asana&logoColor=654B59)
+![Notion](https://img.shields.io/badge/Notion-F0DCE5?style=for-the-badge&logo=notion&logoColor=654B59)
+![Monday](https://img.shields.io/badge/Monday.com-F0DCE5?style=for-the-badge)
 
-![HubSpot](https://img.shields.io/badge/HubSpot-E8DDEC?style=flat-square&logo=hubspot&logoColor=59404D)
-![GoHighLevel](https://img.shields.io/badge/GoHighLevel-E8DDEC?style=flat-square)
-![Shopify](https://img.shields.io/badge/Shopify-E8DDEC?style=flat-square&logo=shopify&logoColor=59404D)
-![Fulfil ERP](https://img.shields.io/badge/Fulfil_ERP-E8DDEC?style=flat-square)
-![Apollo](https://img.shields.io/badge/Apollo.io-E8DDEC?style=flat-square)
+### CRM & business systems
 
-#### Data & Automation
+![HubSpot](https://img.shields.io/badge/HubSpot-E8DFEF?style=for-the-badge&logo=hubspot&logoColor=654B59)
+![GoHighLevel](https://img.shields.io/badge/GoHighLevel-E8DFEF?style=for-the-badge)
+![Shopify](https://img.shields.io/badge/Shopify-E8DFEF?style=for-the-badge&logo=shopify&logoColor=654B59)
+![Fulfil](https://img.shields.io/badge/Fulfil_ERP-E8DFEF?style=for-the-badge)
+![Salesforce](https://img.shields.io/badge/Salesforce-E8DFEF?style=for-the-badge&logo=salesforce&logoColor=654B59)
 
-![Excel](https://img.shields.io/badge/Microsoft_Excel-F0E1DF?style=flat-square)
-![Google Sheets](https://img.shields.io/badge/Google_Sheets-F0E1DF?style=flat-square&logo=googlesheets&logoColor=59404D)
-![Power Query](https://img.shields.io/badge/Power_Query-F0E1DF?style=flat-square)
-![Apps Script](https://img.shields.io/badge/Google_Apps_Script-F0E1DF?style=flat-square&logo=googleappsscript&logoColor=59404D)
+### Data & workflow automation
 
-#### AI & Research
+![Excel](https://img.shields.io/badge/Excel-F1E4DC?style=for-the-badge)
+![Google Sheets](https://img.shields.io/badge/Google_Sheets-F1E4DC?style=for-the-badge&logo=googlesheets&logoColor=654B59)
+![Power Query](https://img.shields.io/badge/Power_Query-F1E4DC?style=for-the-badge)
+![Apps Script](https://img.shields.io/badge/Apps_Script-F1E4DC?style=for-the-badge&logo=googleappsscript&logoColor=654B59)
 
-![ChatGPT](https://img.shields.io/badge/ChatGPT-E9D5DF?style=flat-square)
-![Claude](https://img.shields.io/badge/Claude-E9D5DF?style=flat-square&logo=claude&logoColor=59404D)
-![Gemini](https://img.shields.io/badge/Gemini-E9D5DF?style=flat-square&logo=googlegemini&logoColor=59404D)
-![Perplexity](https://img.shields.io/badge/Perplexity-E9D5DF?style=flat-square&logo=perplexity&logoColor=59404D)
-![Copilot](https://img.shields.io/badge/Microsoft_Copilot-E9D5DF?style=flat-square)
+### AI & intelligent workflows
 
-#### Communication & Creative
+![ChatGPT](https://img.shields.io/badge/ChatGPT-F0DCE5?style=for-the-badge)
+![Claude](https://img.shields.io/badge/Claude-F0DCE5?style=for-the-badge&logo=claude&logoColor=654B59)
+![Gemini](https://img.shields.io/badge/Gemini-F0DCE5?style=for-the-badge&logo=googlegemini&logoColor=654B59)
+![Perplexity](https://img.shields.io/badge/Perplexity-F0DCE5?style=for-the-badge&logo=perplexity&logoColor=654B59)
+![Copilot](https://img.shields.io/badge/Copilot-F0DCE5?style=for-the-badge)
 
-![Google Workspace](https://img.shields.io/badge/Google_Workspace-E8DDEC?style=flat-square&logo=google&logoColor=59404D)
-![Microsoft 365](https://img.shields.io/badge/Microsoft_365-E8DDEC?style=flat-square)
-![Slack](https://img.shields.io/badge/Slack-E8DDEC?style=flat-square&logo=slack&logoColor=59404D)
-![Canva](https://img.shields.io/badge/Canva-E8DDEC?style=flat-square&logo=canva&logoColor=59404D)
-![Mailchimp](https://img.shields.io/badge/Mailchimp-E8DDEC?style=flat-square&logo=mailchimp&logoColor=59404D)
+### Communication & creative work
 
-#### Technical & Development
+![Google Workspace](https://img.shields.io/badge/Google_Workspace-E8DFEF?style=for-the-badge&logo=google&logoColor=654B59)
+![Microsoft 365](https://img.shields.io/badge/Microsoft_365-E8DFEF?style=for-the-badge)
+![Slack](https://img.shields.io/badge/Slack-E8DFEF?style=for-the-badge&logo=slack&logoColor=654B59)
+![Canva](https://img.shields.io/badge/Canva-E8DFEF?style=for-the-badge&logo=canva&logoColor=654B59)
+![Mailchimp](https://img.shields.io/badge/Mailchimp-E8DFEF?style=for-the-badge&logo=mailchimp&logoColor=654B59)
 
-![GitHub](https://img.shields.io/badge/GitHub-F0E1DF?style=flat-square&logo=github&logoColor=59404D)
-![VS Code](https://img.shields.io/badge/VS_Code-F0E1DF?style=flat-square)
-![HTML](https://img.shields.io/badge/HTML-F0E1DF?style=flat-square&logo=html5&logoColor=59404D)
-![JavaScript](https://img.shields.io/badge/JavaScript-F0E1DF?style=flat-square&logo=javascript&logoColor=59404D)
-![Claude Code](https://img.shields.io/badge/Claude_Code-F0E1DF?style=flat-square&logo=claude&logoColor=59404D)
+### My technical side
+
+![GitHub](https://img.shields.io/badge/GitHub-F1E4DC?style=for-the-badge&logo=github&logoColor=654B59)
+![VS Code](https://img.shields.io/badge/VS_Code-F1E4DC?style=for-the-badge)
+![HTML](https://img.shields.io/badge/HTML-F1E4DC?style=for-the-badge&logo=html5&logoColor=654B59)
+![JavaScript](https://img.shields.io/badge/JavaScript-F1E4DC?style=for-the-badge&logo=javascript&logoColor=654B59)
+![Claude Code](https://img.shields.io/badge/Claude_Code-F1E4DC?style=for-the-badge&logo=claude&logoColor=654B59)
 
 <details>
-<summary><b>There's a little more in the drawer...</b></summary>
+<summary><b>Open the other drawer — additional tools & platforms</b></summary>
 
 <br>
 
-Additional platforms I've worked with or explored, with varying levels of proficiency.
+Additional hands-on experience and familiarity across different platforms.
 
-| Category | Additional tools |
+| Area | Tools |
 |---|---|
 | Project Management | Trello, Microsoft Planner, Microsoft Project |
-| CRM & ERP | Salesforce, Microsoft Dynamics 365, Hunter.io, NetSuite, QuickBooks Commerce |
+| Business Systems | Microsoft Dynamics 365, NetSuite, QuickBooks Commerce |
+| Lead Generation | Apollo.io, Hunter.io |
 | Automation | Excel VBA, ClickUp Automations, Asana Rules, GoHighLevel Workflows |
-| AI Development | GitHub Copilot, Custom GPTs, Gemini API, Microsoft Copilot Studio, AI Agents |
-| AI Productivity | Claude Projects, Claude Cowork, ChatGPT Projects, ChatGPT Work, NotebookLM, Google Gems, Meta AI |
-| Executive Support | Calendly, Adobe Acrobat, Scribe, Dropbox Sign, Adobe Acrobat Sign |
-| Collaboration | Microsoft Teams, Zoom, Google Meet, Loom, Discord, SharePoint, Dropbox |
-| Creative & Marketing | Klaviyo, Adobe Photoshop, Adobe Premiere Pro, CapCut, Frame.io |
-| Technical | Git, GitLab, WordPress |
+| AI Development | GitHub Copilot, Custom GPTs, Gemini API, Microsoft Copilot Studio |
+| AI Productivity | NotebookLM, Claude Projects, ChatGPT Projects, Claude Cowork |
+| Executive Support | Calendly, Scribe, Adobe Acrobat, Dropbox Sign |
+| Collaboration | Microsoft Teams, Zoom, Loom, SharePoint |
+| Creative & Marketing | Klaviyo, Photoshop, Premiere Pro, CapCut |
+| Development | Git, GitLab, WordPress |
 
 </details>
-
----
-
-## 05 / A few things about how I work
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-**01. Organization with a purpose**
-
-A system should make someone's work easier, not give them another system to maintain.
-
-</td>
-<td width="50%" valign="top">
-
-**02. Ownership matters**
-
-I like knowing what's happening, what's pending, and what needs attention before it becomes a problem.
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-**03. AI with human judgment**
-
-I use AI to support research, problem-solving, and productivity. Accuracy, context, and final decisions still matter.
-
-</td>
-<td width="50%" valign="top">
-
-**04. Keep it practical**
-
-Not everything needs automation. Sometimes, a well-designed spreadsheet is exactly what the business needs.
-
-</td>
-</tr>
-</table>
-
----
-
-## 06 / The things I'm curious about lately
-
-My interests go beyond the usual administrative toolkit. I'm particularly interested in how technology can make everyday business operations more efficient.
-
-- AI-powered business workflows
-- CRM and system integrations
-- Automated reporting and dashboards
-- Internal productivity tools
-- Practical applications of AI agents
-- Low-code and AI-assisted development
-
-I enjoy learning by building, testing, and figuring out what actually works.
-
-<details>
-<summary><b>One more thing you might not expect...</b></summary>
 
 <br>
 
-My educational background is in Nursing, which has given me a strong appreciation for accuracy, confidentiality, documentation, and working responsibly with sensitive information.
+![Chapter 05](https://img.shields.io/badge/05-A_FEW_WORKING_NOTES-D8A5B5?style=for-the-badge&labelColor=654B59)
 
-**Additional professional development**
+## How I approach my work
 
-- HIPAA Privacy & Security — with Distinction
+> **Keep it simple.**
+>
+> A good system should make someone's work easier, not give them another system to maintain.
+
+> **Stay a step ahead.**
+>
+> I'd rather catch a missing detail early than turn it into an urgent problem later.
+
+> **Use technology thoughtfully.**
+>
+> AI is useful for research, problem-solving, and productivity. Human judgment and accuracy still matter.
+
+> **Make things easy to hand over.**
+>
+> Clear documentation and organized workflows are just as important as getting the task done.
+
+<br>
+
+![Chapter 06](https://img.shields.io/badge/06-THE_CURIOSITY_CORNER-D8A5B5?style=for-the-badge&labelColor=654B59)
+
+## Always something new to explore
+
+I'm particularly interested in the intersection of business operations, technology, and practical automation.
+
+![AI Agents](https://img.shields.io/badge/AI_Agents-E8DFEF?style=flat-square)
+![Integrations](https://img.shields.io/badge/System_Integrations-F0DCE5?style=flat-square)
+![Reporting](https://img.shields.io/badge/Automated_Reporting-F1E4DC?style=flat-square)
+![Development](https://img.shields.io/badge/AI_Assisted_Development-E8DFEF?style=flat-square)
+![Productivity](https://img.shields.io/badge/Internal_Productivity_Tools-F0DCE5?style=flat-square)
+
+<details>
+<summary><b>A slightly unexpected part of my background</b></summary>
+
+<br>
+
+My academic background is in Nursing, which has shaped my approach to documentation, accuracy, confidentiality, and responsibility.
+
+![Education](https://img.shields.io/badge/Bachelor_of_Science-Nursing-D8A5B5?style=flat-square&labelColor=654B59)
+
+![HIPAA](https://img.shields.io/badge/HIPAA_Privacy_%26_Security-With_Distinction-C6B5D8?style=flat-square&labelColor=654B59)
 
 </details>
+
+<br>
 
 ---
 
 <div align="center">
 
-<sub>07 / THE NEXT CHAPTER</sub>
+![Chapter 07](https://img.shields.io/badge/07-THE_NEXT_CHAPTER-D8A5B5?style=for-the-badge&labelColor=654B59)
 
-## Let's make good work happen.
+## Good things happen when the right people connect.
 
-I'm interested in long-term remote opportunities where I can support growing businesses, improve internal operations, and contribute to meaningful projects.
+I'm open to long-term remote opportunities in business operations, executive assistance, virtual assistance, project coordination, and workflow automation.
 
-Whether you need someone to manage the details, coordinate the moving parts, or improve the systems behind them, I'd love to hear what you're working on.
-
-<br>
-
-[![LinkedIn](https://img.shields.io/badge/Let's_Connect-D8A5B5?style=for-the-badge&logo=linkedin&logoColor=493344)](https://linkedin.com/in/paulaflorentino)
-[![Email](https://img.shields.io/badge/Say_Hello-E8DDEC?style=for-the-badge&logo=gmail&logoColor=493344)](mailto:traehflorentino@gmail.com)
+If you're building something and need someone who can keep the moving parts organized, I'd love to hear about it.
 
 <br>
 
-<sub>Made with curiosity, intention, and a soft spot for organized spreadsheets.</sub>
+[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-C58FA5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/paulaflorentino)
+[![Email](https://img.shields.io/badge/Send_me_an_email-B5A0CA?style=for-the-badge&logo=gmail&logoColor=white)](mailto:traehflorentino@gmail.com)
 
-<sub>PAULA FLORENTINO · PHILIPPINES</sub>
+<br>
+
+<sub>Thank you for stopping by my little corner of GitHub.</sub>
+
+<br>
+
+![Footer](https://img.shields.io/badge/PAULA_FLORENTINO-ORGANIZE._IMPROVE._CREATE.-D8A5B5?style=for-the-badge&labelColor=654B59)
 
 </div>
